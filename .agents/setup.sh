@@ -27,7 +27,9 @@ fi
   scikit-image \
   onnxruntime \
   google-colab-cli \
-  keyrings.alt
+  keyrings.alt \
+  kaggle \
+  six
 
 PATH_LINE="export PATH=\"$REPO_DIR/.venv/bin:\$PATH\""
 touch "$HOME/.bashrc"
